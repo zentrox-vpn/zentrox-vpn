@@ -2,16 +2,16 @@
 
 **POWER WITHOUT LIMITS**
 
-Internet sin bloqueos, con IP estática y privada de Miami.
+Internet sin bloqueos, con IP estática de Miami.
 
 Zentrox VPN es un servicio de VPN para navegar, comprar y usar tus cuentas
-sin restricciones de región: una IP fija, siempre la misma, tuya mientras
-dure tu plan. Sin compartir dirección con miles de desconocidos como en
-las VPN gratis.
+sin restricciones de región: una IP fija, siempre la misma, compartida
+con muy pocos clientes — no con miles de desconocidos como en las VPN
+gratis. Y en el plan VIP la IP es dedicada: solo tuya.
 
 ## Qué ofrece
 
-- **IP estática y privada** de Miami, la misma siempre.
+- **IP estática** de Miami, la misma siempre. En el plan **VIP, dedicada** para ti solo.
 - **Prueba gratuita de 3 días**, sin pagar nada.
 - Planes para cada necesidad, de 10 GB en adelante.
 - **Entrega automática e inmediata** después del pago.
